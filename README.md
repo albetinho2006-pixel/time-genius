@@ -22,3 +22,4 @@ Contact: albetinho2006@gmail.com
 
 
 Updated deployment trigger after connecting Cloudflare Pages to GitHub.\n
+Deployment configuration: Cloudflare Pages deploys changes from the main branch.\n
