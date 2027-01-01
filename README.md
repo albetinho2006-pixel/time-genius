@@ -19,3 +19,6 @@ Deploy the repository root as a static site on Cloudflare Pages. No build comman
 Time calculations run in the browser. See [Privacy Policy](privacy.html) and [Terms](terms.html).
 
 Contact: albetinho2006@gmail.com
+
+
+Updated deployment trigger after connecting Cloudflare Pages to GitHub.\n
